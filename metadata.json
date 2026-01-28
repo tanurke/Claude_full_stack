@@ -1,0 +1,5 @@
+{
+  "name": "Alchem DQ Portal",
+  "description": "A secure, client-side data quality validation portal for contractor cost data submissions.",
+  "requestFramePermissions": []
+}

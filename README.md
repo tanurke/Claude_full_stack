@@ -15,6 +15,10 @@ View your app in AI Studio: https://ai.studio/apps/drive/1kk4txozP1WaRg8_tkfPBrI
 
 1. Install dependencies:
    `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
+2. Create a `.env.local` in the project root with:
+   - `GEMINI_API_KEY` – your Gemini API key
+   - `VITE_SUPABASE_URL` – your Supabase project URL
+   - `VITE_SUPABASE_ANON_KEY` – your Supabase anonymous (public) key
+3. Run the Supabase migration (see `supabase/migrations/README.md`) to create tables and RLS.
+4. Run the app:
    `npm run dev`

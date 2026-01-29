@@ -48,7 +48,7 @@ export interface ValidationRule {
 export type RuleConfig = Record<string, boolean>;
 
 export interface SubmissionHistoryItem {
-  id: number;
+  id: string | number;
   filename: string;
   date: string;
   status: 'PASS' | 'FAIL' | 'WARN';
